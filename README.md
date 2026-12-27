@@ -61,6 +61,7 @@
 | 模型 | `XHToken/Spark-X2.6-1.7B-GGUF`，catalog revision `d975b0a516dc8246432468178e28bc32d1ba52dc`，`Q4_K_M` |
 | 权重 | `Spark-X2.6-1.7B-Q4_K_M.gguf`，1,768,720,512 字节，SHA-256 `7abd9859c10924be3c583945456fa9b25d0569484876105a7b7376f7938fffb7` |
 | 本地运行时 | SparkACEHarness `runtime-v1` 的 `sparkaceharness-runtime-win32-x64.zip`，解包到 `resources/local-model/runtime/win32-x64` |
+| 主机 | Windows x64 内核 10.0.26300；AMD Ryzen AI 9 HX 370；24 个逻辑 CPU；11.62 GiB 可用内存 |
 | 推理设备 | CPU，`device=none`，`gpuLayers=0`；机器有 AMD Radeon 890M，但本基线禁用了 GPU 与 DSpark 生成加速 |
 | 推理参数 | `contextWindow=16384`，`outputTokenLimit=6144`，`threads=auto`，`kvCache=f16`，`temperature` 未额外覆写 |
 | 工作区 | 每次运行使用单独的 `runs/<UTC 时间>/workspace`，只放本次输入与交付文件 |
