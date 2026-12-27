@@ -1,0 +1,47 @@
+{
+  "startedAt": "2026-12-27T00:54:11.035Z",
+  "finishedAt": "2026-12-27T01:08:34.209Z",
+  "elapsedMs": 863175,
+  "harness": {
+    "version": "AgentKernel",
+    "commit": "241b2d51e9c5c8c6a12287e90ab6e1eddf0f18a6",
+    "toolMode": "auto",
+    "workingDirectory": "E:\\赚钱\\spark-entry\\runs\\2026-12-27T00-54-11-013Z\\workspace"
+  },
+  "model": {
+    "id": "spark-x2.6-1.7b",
+    "repository": "XHToken/Spark-X2.6-1.7B-GGUF",
+    "revision": "d975b0a516dc8246432468178e28bc32d1ba52dc",
+    "file": "Spark-X2.6-1.7B-Q4_K_M.gguf",
+    "quantization": "Q4_K_M",
+    "bytes": 1768720512,
+    "settings": {
+      "device": "none",
+      "gpuLayers": 0,
+      "threads": "auto",
+      "contextWindow": 16384,
+      "outputTokenLimit": 6144,
+      "idleSeconds": 900,
+      "generationAcceleration": false,
+      "kvCache": "f16"
+    },
+    "preparedAt": "2026-12-27T00:54:18.348Z"
+  },
+  "run": {
+    "conversationId": "a932ced0-fd59-4885-aea1-018a24605eda",
+    "eventCount": 1332,
+    "finalEvent": {
+      "type": "run.finished",
+      "runId": "dba59e43-197a-4aae-bb0d-41823bbd40ac",
+      "sequence": 1332
+    },
+    "responseExists": true
+  },
+  "checks": {
+    "responseBytes": 1257,
+    "responseSha256": "655020128895bc62909c39b198822276a1917691e2b508a866f7a4759de0c812",
+    "exitCode": 0,
+    "stdout": "共 12 条，自动核对通过 12 条，需复查 0 条。",
+    "stderr": ""
+  }
+}

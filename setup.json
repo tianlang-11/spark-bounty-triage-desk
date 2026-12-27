@@ -1,0 +1,48 @@
+{
+  "harness": {
+    "version": "AgentKernel",
+    "commit": "241b2d51e9c5c8c6a12287e90ab6e1eddf0f18a6",
+    "toolMode": "auto",
+    "workingDirectory": "E:\\赚钱\\spark-entry\\runs\\2026-12-27T00-54-11-013Z\\workspace"
+  },
+  "model": {
+    "id": "spark-x2.6-1.7b",
+    "repository": "XHToken/Spark-X2.6-1.7B-GGUF",
+    "revision": "d975b0a516dc8246432468178e28bc32d1ba52dc",
+    "file": "Spark-X2.6-1.7B-Q4_K_M.gguf",
+    "quantization": "Q4_K_M",
+    "bytes": 1768720512,
+    "settings": {
+      "device": "none",
+      "gpuLayers": 0,
+      "threads": "auto",
+      "contextWindow": 16384,
+      "outputTokenLimit": 6144,
+      "idleSeconds": 900,
+      "generationAcceleration": false,
+      "kvCache": "f16"
+    },
+    "preparedAt": "2026-12-27T00:54:18.348Z"
+  },
+  "deviceCapabilities": [
+    {
+      "id": "Vulkan0",
+      "name": "AMD Radeon(TM) 890M Graphics",
+      "totalMiB": 10044,
+      "freeMiB": 9542,
+      "kv": {
+        "vendor": "1002",
+        "pci": "150e",
+        "driver": "8388939",
+        "q8": true,
+        "v8": true,
+        "dspark": false,
+        "legacy": false
+      }
+    }
+  ],
+  "node": "v24.11.1",
+  "platform": "win32",
+  "arch": "x64",
+  "cpuCount": 24
+}

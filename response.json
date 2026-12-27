@@ -1,0 +1,62 @@
+[
+  {
+    "id": "A",
+    "decision": "复核",
+    "evidence": "纯报告的计时规则待确认"
+  },
+  {
+    "id": "B",
+    "decision": "排除",
+    "evidence": "40 个名额已满"
+  },
+  {
+    "id": "C",
+    "decision": "排除",
+    "evidence": "项目已终止，未完成的悬赏全部撤回"
+  },
+  {
+    "id": "D",
+    "decision": "复核",
+    "evidence": "提交前必须购买指定开发板或自备真实设备"
+  },
+  {
+    "id": "E",
+    "decision": "复核",
+    "evidence": "仅为投稿人提议，尚无出资人承诺"
+  },
+  {
+    "id": "F",
+    "decision": "竞赛",
+    "evidence": "需公开演示并由评委择优"
+  },
+  {
+    "id": "G",
+    "decision": "排除",
+    "evidence": "必须先支付链上手续费，费用由参与者承担"
+  },
+  {
+    "id": "H",
+    "decision": "排除",
+    "evidence": "积分不兑换现金"
+  },
+  {
+    "id": "I",
+    "decision": "候选",
+    "evidence": "明确允许 AI 协助，无需付费"
+  },
+  {
+    "id": "J",
+    "decision": "复核",
+    "evidence": "出资方未确认"
+  },
+  {
+    "id": "K",
+    "decision": "排除",
+    "evidence": "禁止 AI 生成核心代码"
+  },
+  {
+    "id": "L",
+    "decision": "候选",
+    "evidence": "允许 AI 辅助，尚有名额"
+  }
+]
