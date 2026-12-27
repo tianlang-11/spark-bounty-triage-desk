@@ -46,7 +46,7 @@ const responseRows = cases.map(({ id, source, decision: expected }) => {
     </tr>`
 }).join('')
 
-const rawJson = JSON.stringify(response, null, 2)
+const rawJson = '[\n' + response.map(row => '  ' + JSON.stringify(row)).join(',\n') + '\n]'
 
 const toolRows = [
   ['01', 'read', '读取工作区 input.txt', 'completed'],
@@ -145,7 +145,7 @@ const html = `<!doctype html>
   .case { display: grid; grid-template-columns: 34px 1fr; gap: 10px; align-items: start; min-height: 72px; padding: 12px 14px; border-radius: 14px; background: rgba(255,255,255,.045); font-size: 14px; line-height: 1.45; color: #d7dce5; }
   .case-id, .mini-id { display: inline-grid; place-items: center; width: 28px; height: 28px; border-radius: 9px; background: rgba(121,184,255,.12); color: #a9d3ff; font-weight: 700; font-family: ui-monospace, "SFMono-Regular", Consolas, monospace; }
   .two-col { display: grid; grid-template-columns: 1.04fr .96fr; gap: 16px; }
-  .raw { padding: 20px 22px; height: 558px; overflow: hidden; font: 13.5px/1.5 ui-monospace, "SFMono-Regular", Consolas, monospace; color: #cfdcf0; white-space: pre; }
+  .raw { padding: 17px 20px; height: 558px; overflow: hidden; font: 12.1px/1.55 ui-monospace, "SFMono-Regular", Consolas, monospace; color: #cfdcf0; white-space: pre-wrap; overflow-wrap: anywhere; }
   .side-stack { display: grid; gap: 14px; align-content: start; }
   .info { padding: 18px 20px; }
   .info h3 { margin: 0 0 9px; font-size: 16px; }
@@ -179,7 +179,10 @@ const html = `<!doctype html>
   .dot.on { background: #86bfff; box-shadow: 0 0 16px rgba(134,191,255,.65); }
   .review-layout { display: grid; grid-template-columns: 1.46fr .54fr; gap: 16px; margin-top: 22px; }
   .review-table { padding: 12px 16px; height: 583px; overflow: hidden; }
-  .review-table td { font-size: 13px; padding-top: 9px; padding-bottom: 9px; }
+  .review-table th { padding-top: 6px; padding-bottom: 7px; font-size: 11.6px; }
+  .review-table td { font-size: 12px; line-height: 1.25; padding: 5.5px 6px; }
+  .compact-table th { padding-top: 6px; padding-bottom: 7px; font-size: 11.6px; }
+  .compact-table td { font-size: 11.5px; line-height: 1.27; padding: 5.5px 6px; }
   .review-side { display: grid; gap: 14px; align-content: start; }
   .callout { padding: 18px 19px; }
   .callout .big { font-size: 30px; font-weight: 750; letter-spacing: -.03em; margin: 2px 0 8px; }
@@ -208,7 +211,7 @@ const html = `<!doctype html>
 
 <section class="slide" id="slide2">
   <div class="topline"><span><strong>HER Hack-Astron #10</strong> · Open track</span><span>LOCAL INFERENCE / CPU / Q4_K_M</span></div>
-  <div class="headline"><div><h1>模型写出的原始交付物</h1><p class="sub">Spark-X2.6-1.7B 通过 Harness 的 write 工具写出 response.json，标签未在运行后改写。</p></div><span class="step">02 / 05 · 本机推理</span></div>
+  <div class="headline"><div><h1>模型写出的原始交付物</h1><p class="sub">Spark-X2.6-1.7B 通过 Harness 的 write 工具写出 response.json；下图为全部内容，仅压缩空白排版。</p></div><span class="step">02 / 05 · 本机推理</span></div>
   <div class="content two-col">
     <pre class="panel raw">${esc(rawJson)}</pre>
     <div class="side-stack">
@@ -250,8 +253,8 @@ const html = `<!doctype html>
     <div class="metric"><div class="label">自动需复查</div><div class="value">0</div></div>
   </div>
   <div class="content panel table-wrap">
-    <table>
-      <colgroup><col style="width:48px"><col style="width:330px"><col style="width:65px"><col style="width:210px"><col style="width:65px"><col style="width:70px"></colgroup>
+    <table class="compact-table">
+      <colgroup><col style="width:4%"><col style="width:34%"><col style="width:7%"><col style="width:31%"><col style="width:8%"><col style="width:8%"></colgroup>
       <thead><tr><th>编号</th><th>原文</th><th>模型判断</th><th>引用</th><th>参考</th><th>定位</th></tr></thead>
       <tbody>${responseRows}</tbody>
     </table>

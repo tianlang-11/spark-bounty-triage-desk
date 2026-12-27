@@ -69,7 +69,7 @@
 
 ## 可恢复失败与限制
 
-第一次真实尝试把 `outputTokenLimit` 设为 4096。模型开始生成 `write(response.json)`，但参数写到 G 条证据时被上限截断，工作区没有生成可检查的 `response.json`。原始会话状态保存在 [`evidence/aborted-4096-conversation.json`](evidence/aborted-4096-conversation.json) 和 [`evidence/aborted-4096-session.jsonl`](evidence/aborted-4096-session.jsonl)。
+第一次真实尝试把 `outputTokenLimit` 设为 4096。模型开始生成 `write(response.json)`，但参数写到 G 条证据时被上限截断，工作区没有生成可检查的 `response.json`。原始会话状态保存在 [`aborted-4096-conversation.json`](aborted-4096-conversation.json) 和 [`aborted-4096-session.jsonl`](aborted-4096-session.jsonl)。
 
 第二次保持同一套 12 条输入与同一模型，做了两项改变：把输出上限提高到 6144，并把提示收紧为“只保留最短逐字证据、不要长篇推演”。本次运行生成了有效 `response.json`。因此这项恢复展示的是**可容纳长推理的输出预算和输入约束**，不是模型准确率提升；样本只有一轮 A/B 对照，不能据此估计一般成功率。
 
@@ -90,15 +90,15 @@
 4. 确定性检查器生成的 `review.csv`。
 5. 证据范围诊断：自动通过 12 条，仍需接收人关注的 2 条。
 
-![01 输入](screenshots/01-input.png)
+![01 输入](01-input.jpg)
 
-![02 本机模型输出](screenshots/02-response.png)
+![02 本机模型输出](02-response.jpg)
 
-![03 Harness 执行记录](screenshots/03-harness-events.png)
+![03 Harness 执行记录](03-harness-events.jpg)
 
-![04 自动核对表](screenshots/04-review.png)
+![04 自动核对表](04-review.jpg)
 
-![05 人工关注项](screenshots/05-human-review.png)
+![05 人工关注项](05-human-review.jpg)
 
 ## 复现
 
@@ -137,7 +137,7 @@ node run-spark.mjs
 | [`setup.json`](setup.json)、[`evidence.json`](evidence.json) | 固定配置、耗时、校验和与命令输出 |
 | [`events.jsonl`](events.jsonl) | 1,332 条 Harness 事件 |
 | [`walkthrough.html`](walkthrough.html) | 五屏演示的源页面 |
-| [`evidence/`](evidence/) | 4096 token 截断现场与原始运行粘合记录 |
+| [`aborted-4096-conversation.json`](aborted-4096-conversation.json)、[`aborted-4096-session.jsonl`](aborted-4096-session.jsonl) | 4096 token 截断现场与原始会话记录 |
 
 ## 贡献与披露
 
