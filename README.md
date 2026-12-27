@@ -2,7 +2,7 @@
 
 [HER Hack-Astron #10](https://github.com/XHToken/spark-ace-harness/issues/7) 的 Open track 参赛项目。项目把一批公开的模拟悬赏信息交给本机 **SparkACEHarness + Spark-X2.6-1.7B Q4_K_M**，让模型输出可定位的分类结果，再交给确定性检查器生成可复核表格。使用者是独立开发者或小工作室，用来决定哪些任务可以先核实后投入时间。
 
-**投稿状态：待发布。** 截至本报告生成时，尚未在 Hugging Face Discussion 发布，也尚未回帖登记。比赛设置为评委择优评出一名获奖者，奖金为 USD 100，由主办方在结果公布后私下联系获奖者；投稿不等于获奖，本项目尚未产生比赛收入。
+**投稿状态：已发布并完成登记。** 2026-12-27，正式作品发布在 [Hugging Face Discussion #54](https://huggingface.co/XHToken/Spark-X2.6-1.7B-GGUF/discussions/54)，并在 [比赛原帖](https://github.com/XHToken/spark-ace-harness/issues/7#issuecomment-8109161095) 回复了项目直链。比赛设置为评委择优评出一名获奖者，奖金为 USD 100，由主办方在结果公布后私下联系获奖者；投稿不等于获奖，本项目尚未产生比赛收入。
 
 ## 任务与成功条件
 
